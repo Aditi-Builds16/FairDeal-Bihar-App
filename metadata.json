@@ -1,0 +1,6 @@
+{
+  "name": "FairDeal Bihar",
+  "description": "Compare crop selling offers and net earnings for farmers in Bihar with a simple Hindi-first interface and Gemini-powered explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
